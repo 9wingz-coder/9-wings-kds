@@ -9,7 +9,7 @@ Independent kitchen display system owned by Arkan. No Muse login. Dolton first, 
 - Every fries counts: standalone, combo, special +Fries, Seasoned/Cheese/Loaded modifiers, quantity multiplied, no double count name+modifier.
 - Drink chip: specific drink, or DRINK: CUSTOMER CHOICE for combos.
 - Modifier banners: all flats/drums, fried/cooked hard, no sauce, sauce side/inside, extra/light sauce.
-- Side-by-side tickets, demo mode.
+- Side-by-side tickets, demo mode. Ticket items and modifiers are grouped in order: Main/Combo, Sauces, Appetizers/Sides/Fries, Dips, Drinks, Desserts.
 - Clover Orders API sync every 20 seconds when connected. Token encrypted AES-256-GCM server-side, never shown in browser/API.
 
 ## Run locally
@@ -68,4 +68,4 @@ Back up `DATA_FILE` daily (contains hashed passwords, encrypted token, tickets).
 ## Sell / multi-tenant roadmap
 Current: 2-store owned system. To sell: Postgres database, tenant signup/billing (Stripe), per-tenant admin, Clover OAuth/app marketplace approval, audit logs, uptime monitoring, support terms, privacy policy. Do not sell copies with Dolton/Posen defaults/secrets.
 
-READY screen: simple list only — source, customer/order number, READY/NOT READY, handed-out bump. No items/tickets.
+READY screen: simple list only — source beside prominent guest/customer name (fallback order number, then Guest), READY/NOT READY, handed-out bump. No items/tickets.
