@@ -1,0 +1,1 @@
+{"description":"Standalone multi-store kitchen display system for 9 Wings","engines":{"node":">=18"},"main":"server.js","name":"9-wings-standalone-kds","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"version":"1.0.0"}
